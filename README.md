@@ -36,6 +36,16 @@ Uppladdningen kräver att alternativet **Ladda upp plugin** finns för arbetsyta
 
 Använd gärna **Chat** för daglig loggning, recept och uppföljning när `@Viktcoach` finns där. I praktisk användning har Chat gett tydligare diagram och en smidigare upplevelse. Prova `Visa min vikttrend som diagram` eller `BMI` när du har lagt in mätningar. Kör `Diagnostik` om du byter läge och vill kontrollera att Viktcoach hittar dina sparade uppgifter.
 
+### Exempel i chatten
+
+![Illustrerade exempel på registrering och dagsöversikt](docs/viktcoach-chattexempel.webp)
+
+Illustration med fiktiva uppgifter. Utseendet kan variera i ChatGPT.
+
+1. Skriv `Regga 1 ägg som frukost och 2 dl vatten`. Kontrollera att Viktcoach bekräftar både frukosten och vattnet.
+2. Skriv `Dag` eller `Visa min dag` för att se vad som finns registrerat idag.
+3. När du har flera vägningar, prova `Visa min vikttrend som diagram`.
+
 ### Kontrollera att allt sparas
 
 Öppna en ny chatt i samma konto och arbetsyta. Välj `@Viktcoach` och kör `Diagnostik` och sedan `Dag`. Du ska kunna se det du precis registrerade. Öppna gärna Matlogg i Pages om du vill se dokumenten direkt. Skriv `Hjälp` för fler kommandon.
