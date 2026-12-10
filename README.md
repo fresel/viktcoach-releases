@@ -27,10 +27,14 @@ Uppladdningen kräver att alternativet **Ladda upp plugin** finns för arbetsyta
 
 ## Starta din egen logg
 
-1. Starta en ny **Work**-chatt i den arbetsyta där du vill spara dina uppgifter. Skriv `@` och välj **Viktcoach**.
+1. Öppna en ny konversation i **Chat** på det konto och i den arbetsyta där du installerade Viktcoach. Skriv `@` och välj **Viktcoach**. Om Viktcoach bara visas i **Work** på ditt konto kan du göra första starten där.
 2. Skriv `Diagnostik`. Kontrollera att Viktcoach har tillgång till **Pages**. Utan Pages kan Viktcoach hjälpa till i chatten, men loggar och receptbank kan inte sparas.
 3. Skriv `Starta`. Viktcoach letar först efter din befintliga **Matlogg**. Vid en ny start skapar den privata Pages-dokument för bland annat mat, vikt, vätska, mål och recept. **Matlogg** innehåller länkarna till de andra dokumenten. Du kan fylla i mål och preferenser efter hand.
 4. Prova `Dag` för dagens översikt. När du vill logga något kan du till exempel skriva `Regga 1 ägg som frukost`, `Vatten 250 ml` eller `Vikt 87,2` med dina egna värden.
+
+## Använd Viktcoach i Chat
+
+Använd gärna **Chat** för daglig loggning, recept och uppföljning när `@Viktcoach` finns där. I praktisk användning har Chat gett tydligare diagram och en smidigare upplevelse. Prova `Visa min vikttrend som diagram` eller `BMI` när du har lagt in mätningar. Kör `Diagnostik` om du byter läge och vill kontrollera att Viktcoach hittar dina sparade uppgifter.
 
 ## Kom igång med recept
 
