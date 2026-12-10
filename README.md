@@ -56,9 +56,9 @@ Illustration med fiktiva uppgifter. Utseendet kan variera i ChatGPT.
 
 När du har loggat dina måltider kan du skriva `Visa min dag` för att se dem samlade.
 
-<img src="docs/viktcoach-dagens-maltider.webp" width="420" alt="Fiktiv dagsöversikt i Viktcoach med havregrynsgröt till frukost, kycklingsallad till lunch, skyr till mellanmål och lax till middag.">
+<img src="docs/viktcoach-dagens-maltider.webp" width="420" alt="Fiktiv dag med frukost, lunch, middag, två mellanmål och kvällsmål. Totalt 1 900 kcal registrerat av ett mål på 2 100 kcal, med 200 kcal kvar.">
 
-*Illustration av en fiktiv matlogg. Matbilderna är en del av illustrationen.*
+*Illustration av en fiktiv matlogg. Energisumman visar registrerat intag mot dagens mål. I exemplet är kvällsmålet inräknat eftersom det har registrerats.*
 
 ### Följ utvecklingen över tid
 
