@@ -52,6 +52,14 @@ Illustration med fiktiva uppgifter. Utseendet kan variera i ChatGPT.
 2. Skriv `Dag` eller `Visa min dag` för att se vad som finns registrerat idag.
 3. När du har flera vägningar, prova `Visa min vikttrend som diagram`.
 
+### En dag med Viktcoach
+
+När du har loggat dina måltider kan du skriva `Visa min dag` för att se dem samlade.
+
+<img src="docs/viktcoach-dagens-maltider.webp" width="420" alt="Fiktiv dagsöversikt i Viktcoach med havregrynsgröt till frukost, kycklingsallad till lunch, skyr till mellanmål och lax till middag.">
+
+*Illustration av en fiktiv matlogg. Matbilderna är en del av illustrationen.*
+
 ### Kontrollera att allt sparas
 
 Öppna en ny chatt i samma konto och arbetsyta. Välj `@Viktcoach` och kör `Diagnostik` och sedan `Dag`. Du ska kunna se det du precis registrerade. Öppna gärna Matlogg i Pages om du vill se dokumenten direkt. Skriv `Hjälp` för fler kommandon.
