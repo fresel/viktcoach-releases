@@ -2,6 +2,12 @@
 
 Viktcoach hjälper dig att följa måltider, vikt och vätska och planera veckans mat i ChatGPT.
 
+## Näringsunderlag och ansvar
+
+Viktcoach sammanställer de livsmedel och portioner du registrerar, näringsvärdena i receptbanken och de mål du själv anger. När en uppgift behöver uppskattas ska Viktcoach markera det. Saknade näringsvärden ska anges som okända. Hur träffsäker en sammanställning blir beror bland annat på hur väl råvaror, produkter och portionsstorlekar är beskrivna.
+
+Jag som har tagit fram Viktcoach är utvecklare. Jag är varken läkare eller kostrådgivare. Viktcoach är ett stöd för egen loggning, planering och uppföljning. Vid medicinska frågor eller behov av individuella kostråd, vänd dig till vården eller en legitimerad dietist.
+
 ## Installera Viktcoach 1.5.2 i ChatGPT
 
 ### Hämta paketet
