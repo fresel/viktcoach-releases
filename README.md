@@ -56,6 +56,8 @@ Illustration med fiktiva uppgifter. Utseendet kan variera i ChatGPT.
 
 När du har loggat dina måltider kan du skriva `Visa min dag` för att se dem samlade.
 
+**Ditt energimål är personligt.** Du kan använda Viktcoach för att gå ner i vikt eller för att behålla vikten och följa dina matvanor. Målet kan justeras över tid när dina behov eller mål förändras. Om du vill äta mer hälsosamt kan du också följa måltidernas innehåll och variation. De 2 100 kcal som visas i bilden är ett fiktivt exempel.
+
 <img src="docs/viktcoach-dagens-maltider.webp" width="420" alt="Fiktiv dag med frukost, lunch, middag, två mellanmål och kvällsmål. Totalt 1 900 kcal registrerat av ett mål på 2 100 kcal, med 200 kcal kvar.">
 
 *Illustration av en fiktiv matlogg. Energisumman visar registrerat intag mot dagens mål. I exemplet är kvällsmålet inräknat eftersom det har registrerats.*
