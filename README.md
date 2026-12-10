@@ -25,11 +25,24 @@ Flödet kräver att **Work** och **Plugin Creator** är tillgängliga på kontot
 
 Uppladdningen kräver att alternativet **Ladda upp plugin** finns för arbetsytan och att du har behörighet. Om en kollega saknar alternativet kan en behörig administratör ladda upp paketet en gång för arbetsytan och göra Viktcoach tillgänglig för medlemmarna. För ett personligt konto utan uppladdningsalternativ finns ingen verifierad väg att installera den här ZIP-filen direkt i ChatGPT på webben.
 
-### Starta din egen logg
+## Starta din egen logg
 
-1. Starta en ny chatt i **Work**. Skriv `@` och välj **Viktcoach**.
-2. Skicka **Diagnostik**. Kontrollera att Viktcoach har tillgång till **Pages** i din miljö. Pages behövs för att spara loggar.
-3. Skicka **Starta** och följ instruktionerna för att konfigurera din egen logg. Prova sedan **Dag** för att öppna dagsöversikten.
+1. Starta en ny **Work**-chatt i den arbetsyta där du vill spara dina uppgifter. Skriv `@` och välj **Viktcoach**.
+2. Skriv `Diagnostik`. Kontrollera att Viktcoach har tillgång till **Pages**. Utan Pages kan Viktcoach hjälpa till i chatten, men loggar och receptbank kan inte sparas.
+3. Skriv `Starta`. Viktcoach letar först efter din befintliga **Matlogg**. Vid en ny start skapar den privata Pages-dokument för bland annat mat, vikt, vätska, mål och recept. **Matlogg** innehåller länkarna till de andra dokumenten. Du kan fylla i mål och preferenser efter hand.
+4. Prova `Dag` för dagens översikt. När du vill logga något kan du till exempel skriva `Regga 1 ägg som frukost`, `Vatten 250 ml` eller `Vikt 87,2` med dina egna värden.
+
+## Kom igång med recept
+
+### Lägg till de 50 standardrecepten
+
+1. Tacka ja när Viktcoach erbjuder standardpaketet efter `Starta`. Om du hoppade över det kan du skriva `Importera standardpaket`. Recepten följer med pluginpaketet.
+2. Läs förhandsgranskningen och godkänn importen uttryckligen. Har du redan recept visar förhandsgranskningen bland annat vilka som är nya, redan finns eller behöver granskas.
+3. Skriv `Recept` för att söka, till exempel `Recept med kyckling`. Skriv `Visa recept REC-ID` och ersätt `REC-ID` med ID:t från sökresultatet. Du kan sedan skriva `Registrera en portion av det här receptet som middag idag`.
+
+### Lägg till egna recept eller importera en receptbank
+
+Klistra in ingredienser och tillagning, ange antal portioner och skriv `Spara det här som ett recept i min receptbank`. Har du en `.vcr`-fil kan du bifoga den och skriva `Importera receptbank`. Granska förhandsgranskningen och godkänn importen. Med `Exportera receptbank` kan du skapa ett receptpaket som bara innehåller receptuppgifter.
 
 Installationen och första starten i en separat ChatGPT-arbetsyta återstår att verifiera för den här förhandsversionen.
 
