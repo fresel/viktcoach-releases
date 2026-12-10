@@ -66,6 +66,10 @@ Skriv `Visa min utveckling de senaste fyra veckorna` för att sammanfatta vikt, 
 
 <img src="docs/viktcoach-utveckling.webp" width="420" alt="Fiktiv fyraveckorsöversikt med vikt, midjemått, antal vägningar och antal dagar med matlogg.">
 
+Diagrammet visar åtta fiktiva vägningar. Vikten går ibland upp mellan två mätningar samtidigt som utvecklingen över hela perioden pekar nedåt.
+
+![Fiktiv vikttrend från 87,4 till 86,0 kg över fyra veckor, med flera mindre uppgångar längs vägen.](docs/viktcoach-vikttrend.webp)
+
 ### Kontrollera att allt sparas
 
 Öppna en ny chatt i samma konto och arbetsyta. Välj `@Viktcoach` och kör `Diagnostik` och sedan `Dag`. Du ska kunna se det du precis registrerade. Öppna gärna Matlogg i Pages om du vill se dokumenten direkt. Skriv `Hjälp` för fler kommandon.
