@@ -60,6 +60,12 @@ När du har loggat dina måltider kan du skriva `Visa min dag` för att se dem s
 
 *Illustration av en fiktiv matlogg. Matbilderna är en del av illustrationen.*
 
+### Följ utvecklingen över tid
+
+Skriv `Visa min utveckling de senaste fyra veckorna` för att sammanfatta vikt, midjemått och hur många dagar du har loggat måltider. För en bild av själva vikttrenden kan du skriva `Visa min vikttrend som diagram`.
+
+<img src="docs/viktcoach-utveckling.webp" width="420" alt="Fiktiv fyraveckorsöversikt med vikt, midjemått, antal vägningar och antal dagar med matlogg.">
+
 ### Kontrollera att allt sparas
 
 Öppna en ny chatt i samma konto och arbetsyta. Välj `@Viktcoach` och kör `Diagnostik` och sedan `Dag`. Du ska kunna se det du precis registrerade. Öppna gärna Matlogg i Pages om du vill se dokumenten direkt. Skriv `Hjälp` för fler kommandon.
