@@ -4,7 +4,7 @@ Viktcoach hjälper dig att följa måltider, vikt och vätska och planera veckan
 
 ## Installera Viktcoach 1.5.2 i ChatGPT
 
-### 1. Hämta paketet
+### Hämta paketet
 
 [Ladda ner viktcoach.zip](https://github.com/fresel/viktcoach-releases/releases/download/v1.5.2/viktcoach.zip) från [förhandsversionen 1.5.2](https://github.com/fresel/viktcoach-releases/releases/tag/v1.5.2). Välj filen **viktcoach.zip** under **Assets** och behåll den som ZIP.
 
@@ -36,6 +36,10 @@ Uppladdningen kräver att alternativet **Ladda upp plugin** finns för arbetsyta
 
 Använd gärna **Chat** för daglig loggning, recept och uppföljning när `@Viktcoach` finns där. I praktisk användning har Chat gett tydligare diagram och en smidigare upplevelse. Prova `Visa min vikttrend som diagram` eller `BMI` när du har lagt in mätningar. Kör `Diagnostik` om du byter läge och vill kontrollera att Viktcoach hittar dina sparade uppgifter.
 
+### Kontrollera att allt sparas
+
+Öppna en ny chatt i samma konto och arbetsyta. Välj `@Viktcoach` och kör `Diagnostik` och sedan `Dag`. Du ska kunna se det du precis registrerade. Öppna gärna Matlogg i Pages om du vill se dokumenten direkt. Skriv `Hjälp` för fler kommandon.
+
 ## Kom igång med recept
 
 ### Lägg till de 50 standardrecepten
@@ -46,7 +50,17 @@ Använd gärna **Chat** för daglig loggning, recept och uppföljning när `@Vik
 
 ### Lägg till egna recept eller importera en receptbank
 
-Klistra in ingredienser och tillagning, ange antal portioner och skriv `Spara det här som ett recept i min receptbank`. Har du en `.vcr`-fil kan du bifoga den och skriva `Importera receptbank`. Granska förhandsgranskningen och godkänn importen. Med `Exportera receptbank` kan du skapa ett receptpaket som bara innehåller receptuppgifter.
+Klistra in ingredienser och tillagning, ange antal portioner och skriv `Spara det här som ett recept i min receptbank`. Har du en `.vcr`-fil kan du bifoga den och skriva `Importera receptbank`. Granska förhandsgranskningen och godkänn importen. Med `Exportera receptbank` eller `Exportera favoriter` kan du skapa en `.vcr`-fil att dela. Receptpaketet innehåller receptuppgifter. Personliga loggar och betyg ingår inte.
+
+## Om något saknas
+
+| Det du ser | Gör så här |
+| --- | --- |
+| `@Viktcoach` syns inte i Chat | Kontrollera att du är inloggad på rätt konto och arbetsyta och att Viktcoach syns bland installerade pluginer. Prova Work om Viktcoach finns där. |
+| Viktcoach hittar ingen sparad logg | Kör `Diagnostik` och kontrollera att du är i samma konto, arbetsyta och eventuella projekt som när du loggade. Om du redan har en logg, be Viktcoach hitta den innan du skapar en ny. |
+| Receptbanken är tom | Kör `Receptpaket` för att se om standardpaketet har importerats. Kör `Importera standardpaket` om det saknas och godkänn efter förhandsgranskningen. |
+
+Har du redan Viktcoach? Kör `Version` och `Diagnostik` i din befintliga installation. Efter att du uppdaterat paketet kan du köra `Uppgradera` för att förhandsgranska eventuella ändringar av dina sparade dokument. Granska innan du godkänner.
 
 Installationen och första starten i en separat ChatGPT-arbetsyta återstår att verifiera för den här förhandsversionen.
 
